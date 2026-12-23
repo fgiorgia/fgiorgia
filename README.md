@@ -49,15 +49,6 @@ Statistical study of how social media usage relates to anxiety, depression, ADHD
 - Correlation analysis and t-tests with significance testing (α = 0.05), separating real signals from chance
 - Composite mental-health scoring features and a logistic regression model to predict at-risk profiles
 
-## 📗 IKEA App Reviews Analysis (Excel)
- 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white)
-![Statistics](https://img.shields.io/badge/Inferential_Statistics-blue)
- 
-🔗 [See the project →](https://github.com/fgiorgia/ikea-app-reviews-analysis)
- 
-Sentiment and statistical analysis of IKEA app reviews from the Google Play Store, built entirely in Excel. Includes data cleaning, descriptive stats, hypothesis testing (t-test, confidence intervals, Pearson's correlation), visualizations, and a [presentation with business recommendations](https://github.com/fgiorgia/ikea-app-reviews-analysis/blob/main/2023-10-03-ikea_app_reviews_presentation.pdf).
- 
 ## 📝 Customer Feedback Analysis (Excel)
  
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white)
